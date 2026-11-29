@@ -1,0 +1,23 @@
+name: Data issue
+description: A number, level or summary looks wrong compared with CDC
+labels: [data]
+body:
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      placeholder: CA:Los Angeles
+    validations:
+      required: true
+  - type: input
+    id: week
+    attributes:
+      label: Week ending
+      placeholder: 2026-11-14
+  - type: textarea
+    id: details
+    attributes:
+      label: What looks wrong?
+      description: Link the CDC source (data.cdc.gov dataset or CDC map) you compared with.
+    validations:
+      required: true

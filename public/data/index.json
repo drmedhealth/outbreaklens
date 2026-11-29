@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-28T23:23:34.628Z",
+  "weekEnd": "2026-11-14",
+  "places": [
+    {
+      "id": "US",
+      "name": "United States",
+      "file": "places/us.json",
+      "ai": false
+    },
+    {
+      "id": "CA",
+      "name": "California",
+      "file": "places/ca.json",
+      "ai": false
+    },
+    {
+      "id": "CA:Los Angeles",
+      "name": "Los Angeles County, CA",
+      "file": "places/ca--los-angeles.json",
+      "ai": false
+    }
+  ]
+}

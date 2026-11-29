@@ -1,0 +1,91 @@
+{
+  "name": "outbreaklens",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OutbreakLens: open CDC wastewater and respiratory data for any US state or county, in plain language. Embeddable by health departments.",
+  "license": "MIT",
+  "author": "Dr. Nilesh Panchal",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/drmedhealth/outbreaklens.git"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --port 3201",
+    "prebuild": "npm run build:embed",
+    "build": "next build",
+    "postbuild": "node scripts/flatten-segment-prefetch.mjs",
+    "build:embed": "vite build --config widget/vite.config.ts",
+    "build:map": "tsx scripts/build-map.ts",
+    "preview": "node scripts/serve-static.mjs",
+    "snapshots": "tsx scripts/weekly-summaries.ts",
+    "fixtures:record": "tsx scripts/record-fixtures.ts",
+    "lint": "eslint --max-warnings=0",
+    "lint:fix": "eslint --fix",
+    "typecheck": "next typegen && tsc --noEmit",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "@react-three/fiber": "^9.8.2",
+    "framer-motion": "^14.14.0",
+    "lucide-react": "^1.82.0",
+    "next": "16.4.6",
+    "next-themes": "^0.4.6",
+    "qrcode": "^1.5.4",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "three": "^0.187.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@tailwindcss/postcss": "4.3.3",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.13",
+    "@types/d3-geo": "^3.1.0",
+    "@types/node": "^22.20.7",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/three": "^0.187.0",
+    "@types/topojson-client": "^3.1.5",
+    "@vitejs/plugin-react": "^5.2.0",
+    "d3-geo": "^3.1.1",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "eslint-config-prettier": "^10.1.9",
+    "fake-indexeddb": "^6.2.8",
+    "husky": "^9.1.7",
+    "jsdom": "^29.1.1",
+    "lint-staged": "^16.4.0",
+    "prettier": "^3.10.1",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "tailwindcss": "4.3.3",
+    "topojson-client": "^3.1.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5",
+    "us-atlas": "^3.0.1",
+    "vite": "^7.3.8",
+    "vitest": "^4.1.12"
+  },
+  "lint-staged": {
+    "*.{ts,tsx,js,mjs}": [
+      "eslint --fix --max-warnings=0",
+      "prettier --write"
+    ],
+    "*.{json,md,css,yml,yaml}": [
+      "prettier --write"
+    ]
+  }
+}

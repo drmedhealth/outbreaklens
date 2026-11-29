@@ -1,0 +1,60 @@
+name: Weekly summaries
+
+# CDC publishes wastewater and hospital data on Fridays. This job runs every Saturday, fetches
+# the places in config/places.json, writes static JSON snapshots to public/data/ and commits
+# them, which redeploys the static site. Embeds and visitors then need no live CDC call and no
+# AI key.
+#
+# Optional repository secrets (Settings -> Secrets and variables -> Actions):
+#   ANTHROPIC_API_KEY  AI-written weekly summaries with Claude (preferred)
+#   OPENAI_API_KEY     used only if ANTHROPIC_API_KEY is not set
+# Optional repository variables: ANTHROPIC_MODEL (default claude-opus-5-5), OPENAI_MODEL.
+# Without a secret, the deterministic summary is used.
+
+on:
+  schedule:
+    - cron: "17 14 * * 6" # Saturdays 14:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-summaries
+  cancel-in-progress: false
+
+env:
+  HUSKY: "0"
+
+jobs:
+  snapshots:
+    name: Fetch CDC data and write snapshots
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Generate snapshots
+        run: npm run snapshots
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+      - name: Validate snapshots against the app schema
+        run: npx vitest run widget/src/render.test.ts
+      - name: Commit if anything changed
+        run: |
+          if git diff --quiet -- public/data; then
+            echo "No data changes this week."
+            exit 0
+          fi
+          git config user.name "outbreaklens-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data
+          git commit -m "data: weekly CDC snapshots $(date -u +%Y-%m-%d)"
+          git push

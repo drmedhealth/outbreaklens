@@ -1,0 +1,86 @@
+# Render Blueprint: deploys OutbreakLens as a free static site.
+# https://render.com/docs/blueprint-spec
+#
+# The site is a Next.js static export (`out/`, trailing-slash URLs, so no rewrite rules are
+# needed). The weekly GitHub Action commits fresh snapshots to public/data/, which triggers a
+# redeploy.
+#
+# Domain: episurveillance.com (brand: OutbreakLens). Point the apex (ALIAS/A record) and a www
+# CNAME at the Render host. NEXT_PUBLIC_SITE_URL must match DEFAULT_SITE_URL in
+# src/lib/config/site.ts.
+services:
+  - type: web
+    name: outbreaklens
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./out
+    pullRequestPreviewsEnabled: true
+    domains:
+      - episurveillance.com
+      - www.episurveillance.com
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: HUSKY
+        value: "0"
+      - key: NEXT_PUBLIC_SITE_URL
+        value: https://episurveillance.com
+    headers:
+      # Security -----------------------------------------------------------------------------
+      # connect-src: CDC open data plus the four BYOK AI providers, nothing else.
+      # 'unsafe-inline' scripts are required by the inline bootstrap of a static Next.js export.
+      # frame-ancestors is deliberately not set here: /widget/ must be embeddable by any site.
+      - path: /*
+        name: Content-Security-Policy
+        value: >-
+          default-src 'self';
+          script-src 'self' 'unsafe-inline';
+          style-src 'self' 'unsafe-inline';
+          img-src 'self' data: blob:;
+          font-src 'self';
+          connect-src 'self' https://data.cdc.gov https://api.anthropic.com https://api.openai.com https://generativelanguage.googleapis.com https://openrouter.ai;
+          worker-src 'self' blob:;
+          object-src 'none';
+          base-uri 'self';
+          form-action 'self'
+      # Pages that hold an API key field must never be framed (clickjacking).
+      - path: /settings/*
+        name: Content-Security-Policy
+        value: frame-ancestors 'none'
+      - path: /settings/*
+        name: X-Frame-Options
+        value: DENY
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: Permissions-Policy
+        value: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+      - path: /*
+        name: Strict-Transport-Security
+        value: max-age=63072000; includeSubDomains
+      # Embeds: script and snapshots are readable from any origin ------------------------------
+      - path: /embed/*
+        name: Access-Control-Allow-Origin
+        value: "*"
+      - path: /embed/*
+        name: Cross-Origin-Resource-Policy
+        value: cross-origin
+      - path: /embed/*
+        name: Cache-Control
+        value: public, max-age=3600
+      - path: /data/*
+        name: Access-Control-Allow-Origin
+        value: "*"
+      - path: /data/*
+        name: Cross-Origin-Resource-Policy
+        value: cross-origin
+      - path: /data/*
+        name: Cache-Control
+        value: public, max-age=1800
+      - path: /_next/static/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable

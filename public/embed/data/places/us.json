@@ -1,0 +1,1296 @@
+{
+  "version": 1,
+  "place": {
+    "kind": "nation",
+    "id": "US",
+    "name": "United States",
+    "stateCode": null,
+    "county": null
+  },
+  "generatedAt": "2026-11-28T23:23:38.427Z",
+  "wastewater": {
+    "weekEnd": "2026-11-14",
+    "cdcUpdated": "2026-11-20",
+    "series": {
+      "covid": {
+        "pathogen": "covid",
+        "points": [
+          {
+            "week": "2026-05-23",
+            "value": 1,
+            "level": "very-low",
+            "sites": 1176
+          },
+          {
+            "week": "2026-05-30",
+            "value": 1,
+            "level": "very-low",
+            "sites": 1119
+          },
+          {
+            "week": "2026-06-06",
+            "value": 1,
+            "level": "very-low",
+            "sites": 1149
+          },
+          {
+            "week": "2026-06-13",
+            "value": 1,
+            "level": "very-low",
+            "sites": 1134
+          },
+          {
+            "week": "2026-06-20",
+            "value": 1,
+            "level": "very-low",
+            "sites": 1091
+          },
+          {
+            "week": "2026-06-27",
+            "value": 1,
+            "level": "very-low",
+            "sites": 1118
+          },
+          {
+            "week": "2026-07-04",
+            "value": 1,
+            "level": "very-low",
+            "sites": 1025
+          },
+          {
+            "week": "2026-07-11",
+            "value": 1,
+            "level": "very-low",
+            "sites": 1093
+          },
+          {
+            "week": "2026-07-18",
+            "value": 1,
+            "level": "very-low",
+            "sites": 1146
+          },
+          {
+            "week": "2026-07-25",
+            "value": 1.28,
+            "level": "very-low",
+            "sites": 1109
+          },
+          {
+            "week": "2026-08-01",
+            "value": 1.54,
+            "level": "very-low",
+            "sites": 1141
+          },
+          {
+            "week": "2026-08-08",
+            "value": 1.81,
+            "level": "very-low",
+            "sites": 1130
+          },
+          {
+            "week": "2026-08-15",
+            "value": 2.3,
+            "level": "very-low",
+            "sites": 1130
+          },
+          {
+            "week": "2026-08-22",
+            "value": 2.81,
+            "level": "low",
+            "sites": 1121
+          },
+          {
+            "week": "2026-08-29",
+            "value": 3.39,
+            "level": "low",
+            "sites": 1141
+          },
+          {
+            "week": "2026-09-05",
+            "value": 3.85,
+            "level": "low",
+            "sites": 1160
+          },
+          {
+            "week": "2026-09-12",
+            "value": 4.46,
+            "level": "low",
+            "sites": 1084
+          },
+          {
+            "week": "2026-09-19",
+            "value": 4.33,
+            "level": "low",
+            "sites": 1044
+          },
+          {
+            "week": "2026-09-26",
+            "value": 3.96,
+            "level": "low",
+            "sites": 1039
+          },
+          {
+            "week": "2026-10-03",
+            "value": 4.47,
+            "level": "low",
+            "sites": 1036
+          },
+          {
+            "week": "2026-10-10",
+            "value": 4.23,
+            "level": "low",
+            "sites": 1013
+          },
+          {
+            "week": "2026-10-17",
+            "value": 4.15,
+            "level": "low",
+            "sites": 985
+          },
+          {
+            "week": "2026-10-24",
+            "value": 4.69,
+            "level": "low",
+            "sites": 1039
+          },
+          {
+            "week": "2026-10-31",
+            "value": 5.08,
+            "level": "moderate",
+            "sites": 1034
+          },
+          {
+            "week": "2026-11-07",
+            "value": 5.66,
+            "level": "moderate",
+            "sites": 1034
+          },
+          {
+            "week": "2026-11-14",
+            "value": 6.35,
+            "level": "moderate",
+            "sites": 770
+          }
+        ],
+        "latest": {
+          "week": "2026-11-14",
+          "value": 6.35,
+          "level": "moderate",
+          "sites": 770
+        },
+        "previous": {
+          "week": "2026-11-07",
+          "value": 5.66,
+          "level": "moderate",
+          "sites": 1034
+        },
+        "trend": "steady",
+        "changePct": 12.190812720848047
+      },
+      "flu": {
+        "pathogen": "flu",
+        "points": [
+          {
+            "week": "2026-05-23",
+            "value": 1,
+            "level": "very-low",
+            "sites": 1033
+          },
+          {
+            "week": "2026-05-30",
+            "value": 1,
+            "level": "very-low",
+            "sites": 995
+          },
+          {
+            "week": "2026-06-06",
+            "value": 1,
+            "level": "very-low",
+            "sites": 1023
+          },
+          {
+            "week": "2026-06-13",
+            "value": 1,
+            "level": "very-low",
+            "sites": 1005
+          },
+          {
+            "week": "2026-06-20",
+            "value": 1,
+            "level": "very-low",
+            "sites": 963
+          },
+          {
+            "week": "2026-06-27",
+            "value": 1,
+            "level": "very-low",
+            "sites": 993
+          },
+          {
+            "week": "2026-07-04",
+            "value": 1,
+            "level": "very-low",
+            "sites": 905
+          },
+          {
+            "week": "2026-07-11",
+            "value": 1,
+            "level": "very-low",
+            "sites": 973
+          },
+          {
+            "week": "2026-07-18",
+            "value": 1,
+            "level": "very-low",
+            "sites": 1016
+          },
+          {
+            "week": "2026-07-25",
+            "value": 1,
+            "level": "very-low",
+            "sites": 996
+          },
+          {
+            "week": "2026-08-01",
+            "value": 1,
+            "level": "very-low",
+            "sites": 1029
+          },
+          {
+            "week": "2026-08-08",
+            "value": 1,
+            "level": "very-low",
+            "sites": 1003
+          },
+          {
+            "week": "2026-08-15",
+            "value": 1,
+            "level": "very-low",
+            "sites": 1015
+          },
+          {
+            "week": "2026-08-22",
+            "value": 1,
+            "level": "very-low",
+            "sites": 1007
+          },
+          {
+            "week": "2026-08-29",
+            "value": 1,
+            "level": "very-low",
+            "sites": 1022
+          },
+          {
+            "week": "2026-09-05",
+            "value": 1,
+            "level": "very-low",
+            "sites": 1049
+          },
+          {
+            "week": "2026-09-12",
+            "value": 1,
+            "level": "very-low",
+            "sites": 976
+          },
+          {
+            "week": "2026-09-19",
+            "value": 1,
+            "level": "very-low",
+            "sites": 924
+          },
+          {
+            "week": "2026-09-26",
+            "value": 1,
+            "level": "very-low",
+            "sites": 929
+          },
+          {
+            "week": "2026-10-03",
+            "value": 1,
+            "level": "very-low",
+            "sites": 925
+          },
+          {
+            "week": "2026-10-10",
+            "value": 1,
+            "level": "very-low",
+            "sites": 912
+          },
+          {
+            "week": "2026-10-17",
+            "value": 1,
+            "level": "very-low",
+            "sites": 887
+          },
+          {
+            "week": "2026-10-24",
+            "value": 1,
+            "level": "very-low",
+            "sites": 948
+          },
+          {
+            "week": "2026-10-31",
+            "value": 1,
+            "level": "very-low",
+            "sites": 946
+          },
+          {
+            "week": "2026-11-07",
+            "value": 2.15,
+            "level": "very-low",
+            "sites": 929
+          },
+          {
+            "week": "2026-11-14",
+            "value": 3.03,
+            "level": "low",
+            "sites": 736
+          }
+        ],
+        "latest": {
+          "week": "2026-11-14",
+          "value": 3.03,
+          "level": "low",
+          "sites": 736
+        },
+        "previous": {
+          "week": "2026-11-07",
+          "value": 2.15,
+          "level": "very-low",
+          "sites": 929
+        },
+        "trend": "up",
+        "changePct": 40.93023255813954
+      },
+      "rsv": {
+        "pathogen": "rsv",
+        "points": [
+          {
+            "week": "2026-05-23",
+            "value": 1,
+            "level": "very-low",
+            "sites": 975
+          },
+          {
+            "week": "2026-05-30",
+            "value": 1,
+            "level": "very-low",
+            "sites": 935
+          },
+          {
+            "week": "2026-06-06",
+            "value": 1,
+            "level": "very-low",
+            "sites": 957
+          },
+          {
+            "week": "2026-06-13",
+            "value": 1,
+            "level": "very-low",
+            "sites": 948
+          },
+          {
+            "week": "2026-06-20",
+            "value": 1,
+            "level": "very-low",
+            "sites": 904
+          },
+          {
+            "week": "2026-06-27",
+            "value": 1,
+            "level": "very-low",
+            "sites": 931
+          },
+          {
+            "week": "2026-07-04",
+            "value": 1,
+            "level": "very-low",
+            "sites": 852
+          },
+          {
+            "week": "2026-07-11",
+            "value": 1,
+            "level": "very-low",
+            "sites": 909
+          },
+          {
+            "week": "2026-07-18",
+            "value": 1,
+            "level": "very-low",
+            "sites": 954
+          },
+          {
+            "week": "2026-07-25",
+            "value": 1,
+            "level": "very-low",
+            "sites": 929
+          },
+          {
+            "week": "2026-08-01",
+            "value": 1,
+            "level": "very-low",
+            "sites": 967
+          },
+          {
+            "week": "2026-08-08",
+            "value": 1,
+            "level": "very-low",
+            "sites": 945
+          },
+          {
+            "week": "2026-08-15",
+            "value": 1,
+            "level": "very-low",
+            "sites": 957
+          },
+          {
+            "week": "2026-08-22",
+            "value": 1,
+            "level": "very-low",
+            "sites": 945
+          },
+          {
+            "week": "2026-08-29",
+            "value": 1,
+            "level": "very-low",
+            "sites": 965
+          },
+          {
+            "week": "2026-09-05",
+            "value": 1,
+            "level": "very-low",
+            "sites": 999
+          },
+          {
+            "week": "2026-09-12",
+            "value": 1,
+            "level": "very-low",
+            "sites": 931
+          },
+          {
+            "week": "2026-09-19",
+            "value": 1,
+            "level": "very-low",
+            "sites": 856
+          },
+          {
+            "week": "2026-09-26",
+            "value": 1,
+            "level": "very-low",
+            "sites": 873
+          },
+          {
+            "week": "2026-10-03",
+            "value": 1,
+            "level": "very-low",
+            "sites": 869
+          },
+          {
+            "week": "2026-10-10",
+            "value": 1,
+            "level": "very-low",
+            "sites": 860
+          },
+          {
+            "week": "2026-10-17",
+            "value": 1,
+            "level": "very-low",
+            "sites": 837
+          },
+          {
+            "week": "2026-10-24",
+            "value": 1,
+            "level": "very-low",
+            "sites": 897
+          },
+          {
+            "week": "2026-10-31",
+            "value": 1,
+            "level": "very-low",
+            "sites": 898
+          },
+          {
+            "week": "2026-11-07",
+            "value": 1,
+            "level": "very-low",
+            "sites": 877
+          },
+          {
+            "week": "2026-11-14",
+            "value": 1,
+            "level": "very-low",
+            "sites": 695
+          }
+        ],
+        "latest": {
+          "week": "2026-11-14",
+          "value": 1,
+          "level": "very-low",
+          "sites": 695
+        },
+        "previous": {
+          "week": "2026-11-07",
+          "value": 1,
+          "level": "very-low",
+          "sites": 877
+        },
+        "trend": "steady",
+        "changePct": 0
+      }
+    },
+    "sites": []
+  },
+  "hospital": {
+    "jurisdiction": "USA",
+    "weekEnd": "2026-11-14",
+    "series": {
+      "covid": {
+        "pathogen": "covid",
+        "points": [
+          {
+            "week": "2026-05-23",
+            "rate": 0.35,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-05-30",
+            "rate": 0.3,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-06-06",
+            "rate": 0.28,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-06-13",
+            "rate": 0.27,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-06-20",
+            "rate": 0.25,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-06-27",
+            "rate": 0.26,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-07-04",
+            "rate": 0.29,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-07-11",
+            "rate": 0.32,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-07-18",
+            "rate": 0.37,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-07-25",
+            "rate": 0.44,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-08-01",
+            "rate": 0.52,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-08-08",
+            "rate": 0.58,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-08-15",
+            "rate": 0.67,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-08-22",
+            "rate": 0.8,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-08-29",
+            "rate": 0.99,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-09-05",
+            "rate": 1.13,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-09-12",
+            "rate": 1.21,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-09-19",
+            "rate": 1.32,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-09-26",
+            "rate": 1.32,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-10-03",
+            "rate": 1.26,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-10-10",
+            "rate": 1.19,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-10-17",
+            "rate": 1.18,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-10-24",
+            "rate": 1.2,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-10-31",
+            "rate": 1.37,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-11-07",
+            "rate": 1.34,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-11-14",
+            "rate": 1.49,
+            "level": "very-low"
+          }
+        ],
+        "latest": {
+          "week": "2026-11-14",
+          "rate": 1.49,
+          "level": "very-low"
+        },
+        "trend": "steady"
+      },
+      "flu": {
+        "pathogen": "flu",
+        "points": [
+          {
+            "week": "2026-05-23",
+            "rate": 0.35,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-05-30",
+            "rate": 0.3,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-06-06",
+            "rate": 0.29,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-06-13",
+            "rate": 0.24,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-06-20",
+            "rate": 0.22,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-06-27",
+            "rate": 0.21,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-07-04",
+            "rate": 0.21,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-07-11",
+            "rate": 0.2,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-07-18",
+            "rate": 0.19,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-07-25",
+            "rate": 0.2,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-08-01",
+            "rate": 0.19,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-08-08",
+            "rate": 0.18,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-08-15",
+            "rate": 0.2,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-08-22",
+            "rate": 0.24,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-08-29",
+            "rate": 0.26,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-09-05",
+            "rate": 0.34,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-09-12",
+            "rate": 0.44,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-09-19",
+            "rate": 0.59,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-09-26",
+            "rate": 0.76,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-10-03",
+            "rate": 0.99,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-10-10",
+            "rate": 1.17,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-10-17",
+            "rate": 1.44,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-10-24",
+            "rate": 1.82,
+            "level": "low"
+          },
+          {
+            "week": "2026-10-31",
+            "rate": 2.49,
+            "level": "low"
+          },
+          {
+            "week": "2026-11-07",
+            "rate": 2.85,
+            "level": "low"
+          },
+          {
+            "week": "2026-11-14",
+            "rate": 3.49,
+            "level": "low"
+          }
+        ],
+        "latest": {
+          "week": "2026-11-14",
+          "rate": 3.49,
+          "level": "low"
+        },
+        "trend": "up"
+      },
+      "rsv": {
+        "pathogen": "rsv",
+        "points": [
+          {
+            "week": "2026-05-23",
+            "rate": 0.31,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-05-30",
+            "rate": 0.27,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-06-06",
+            "rate": 0.22,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-06-13",
+            "rate": 0.18,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-06-20",
+            "rate": 0.14,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-06-27",
+            "rate": 0.11,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-07-04",
+            "rate": 0.11,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-07-11",
+            "rate": 0.09,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-07-18",
+            "rate": 0.09,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-07-25",
+            "rate": 0.11,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-08-01",
+            "rate": 0.09,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-08-08",
+            "rate": 0.09,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-08-15",
+            "rate": 0.1,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-08-22",
+            "rate": 0.1,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-08-29",
+            "rate": 0.1,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-09-05",
+            "rate": 0.08,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-09-12",
+            "rate": 0.09,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-09-19",
+            "rate": 0.12,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-09-26",
+            "rate": 0.13,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-10-03",
+            "rate": 0.16,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-10-10",
+            "rate": 0.18,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-10-17",
+            "rate": 0.24,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-10-24",
+            "rate": 0.26,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-10-31",
+            "rate": 0.31,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-11-07",
+            "rate": 0.37,
+            "level": "very-low"
+          },
+          {
+            "week": "2026-11-14",
+            "rate": 0.48,
+            "level": "very-low"
+          }
+        ],
+        "latest": {
+          "week": "2026-11-14",
+          "rate": 0.48,
+          "level": "very-low"
+        },
+        "trend": "steady"
+      }
+    }
+  },
+  "positivity": {
+    "covid": [
+      {
+        "week": "2026-05-30",
+        "percent": 0.8
+      },
+      {
+        "week": "2026-06-06",
+        "percent": 0.9
+      },
+      {
+        "week": "2026-06-13",
+        "percent": 0.9
+      },
+      {
+        "week": "2026-06-20",
+        "percent": 0.9
+      },
+      {
+        "week": "2026-06-27",
+        "percent": 1
+      },
+      {
+        "week": "2026-07-04",
+        "percent": 1.4
+      },
+      {
+        "week": "2026-07-11",
+        "percent": 1.7
+      },
+      {
+        "week": "2026-07-18",
+        "percent": 2.1
+      },
+      {
+        "week": "2026-07-25",
+        "percent": 2.5
+      },
+      {
+        "week": "2026-08-01",
+        "percent": 3.3
+      },
+      {
+        "week": "2026-08-08",
+        "percent": 3.9
+      },
+      {
+        "week": "2026-08-15",
+        "percent": 4.7
+      },
+      {
+        "week": "2026-08-22",
+        "percent": 5.7
+      },
+      {
+        "week": "2026-08-29",
+        "percent": 6.1
+      },
+      {
+        "week": "2026-09-05",
+        "percent": 5.9
+      },
+      {
+        "week": "2026-09-12",
+        "percent": 5.7
+      },
+      {
+        "week": "2026-09-19",
+        "percent": 5.3
+      },
+      {
+        "week": "2026-09-26",
+        "percent": 4.9
+      },
+      {
+        "week": "2026-10-03",
+        "percent": 4.4
+      },
+      {
+        "week": "2026-10-10",
+        "percent": 4.1
+      },
+      {
+        "week": "2026-10-17",
+        "percent": 3.8
+      },
+      {
+        "week": "2026-10-24",
+        "percent": 3.5
+      },
+      {
+        "week": "2026-10-31",
+        "percent": 3.8
+      },
+      {
+        "week": "2026-11-07",
+        "percent": 3.6
+      },
+      {
+        "week": "2026-11-14",
+        "percent": 3.8
+      },
+      {
+        "week": "2026-11-21",
+        "percent": 4.1
+      }
+    ],
+    "flu": [
+      {
+        "week": "2026-05-30",
+        "percent": 1.3
+      },
+      {
+        "week": "2026-06-06",
+        "percent": 0.9
+      },
+      {
+        "week": "2026-06-13",
+        "percent": 0.8
+      },
+      {
+        "week": "2026-06-20",
+        "percent": 0.6
+      },
+      {
+        "week": "2026-06-27",
+        "percent": 0.5
+      },
+      {
+        "week": "2026-07-04",
+        "percent": 0.6
+      },
+      {
+        "week": "2026-07-11",
+        "percent": 0.8
+      },
+      {
+        "week": "2026-07-18",
+        "percent": 0.5
+      },
+      {
+        "week": "2026-07-25",
+        "percent": 0.5
+      },
+      {
+        "week": "2026-08-01",
+        "percent": 0.4
+      },
+      {
+        "week": "2026-08-08",
+        "percent": 0.5
+      },
+      {
+        "week": "2026-08-15",
+        "percent": 0.7
+      },
+      {
+        "week": "2026-08-22",
+        "percent": 0.8
+      },
+      {
+        "week": "2026-08-29",
+        "percent": 1
+      },
+      {
+        "week": "2026-09-05",
+        "percent": 1.5
+      },
+      {
+        "week": "2026-09-12",
+        "percent": 1.7
+      },
+      {
+        "week": "2026-09-19",
+        "percent": 2.5
+      },
+      {
+        "week": "2026-09-26",
+        "percent": 3.1
+      },
+      {
+        "week": "2026-10-03",
+        "percent": 3.9
+      },
+      {
+        "week": "2026-10-10",
+        "percent": 4.8
+      },
+      {
+        "week": "2026-10-17",
+        "percent": 5.9
+      },
+      {
+        "week": "2026-10-24",
+        "percent": 7.6
+      },
+      {
+        "week": "2026-10-31",
+        "percent": 10.1
+      },
+      {
+        "week": "2026-11-07",
+        "percent": 12.2
+      },
+      {
+        "week": "2026-11-14",
+        "percent": 11.8
+      },
+      {
+        "week": "2026-11-21",
+        "percent": 14.7
+      }
+    ],
+    "rsv": [
+      {
+        "week": "2026-05-30",
+        "percent": 1.2
+      },
+      {
+        "week": "2026-06-06",
+        "percent": 1
+      },
+      {
+        "week": "2026-06-13",
+        "percent": 0.9
+      },
+      {
+        "week": "2026-06-20",
+        "percent": 0.9
+      },
+      {
+        "week": "2026-06-27",
+        "percent": 0.7
+      },
+      {
+        "week": "2026-07-04",
+        "percent": 0.6
+      },
+      {
+        "week": "2026-07-11",
+        "percent": 0.6
+      },
+      {
+        "week": "2026-07-18",
+        "percent": 0.5
+      },
+      {
+        "week": "2026-07-25",
+        "percent": 0.4
+      },
+      {
+        "week": "2026-08-01",
+        "percent": 0.4
+      },
+      {
+        "week": "2026-08-08",
+        "percent": 0.4
+      },
+      {
+        "week": "2026-08-15",
+        "percent": 0.4
+      },
+      {
+        "week": "2026-08-22",
+        "percent": 0.5
+      },
+      {
+        "week": "2026-08-29",
+        "percent": 0.4
+      },
+      {
+        "week": "2026-09-05",
+        "percent": 0.5
+      },
+      {
+        "week": "2026-09-12",
+        "percent": 0.4
+      },
+      {
+        "week": "2026-09-19",
+        "percent": 0.4
+      },
+      {
+        "week": "2026-09-26",
+        "percent": 0.6
+      },
+      {
+        "week": "2026-10-03",
+        "percent": 0.5
+      },
+      {
+        "week": "2026-10-10",
+        "percent": 0.8
+      },
+      {
+        "week": "2026-10-17",
+        "percent": 1
+      },
+      {
+        "week": "2026-10-24",
+        "percent": 1
+      },
+      {
+        "week": "2026-10-31",
+        "percent": 1.2
+      },
+      {
+        "week": "2026-11-07",
+        "percent": 1.4
+      },
+      {
+        "week": "2026-11-14",
+        "percent": 1.7
+      },
+      {
+        "week": "2026-11-21",
+        "percent": 2.3
+      }
+    ]
+  },
+  "summary": {
+    "deterministic": "This week in the United States: wastewater activity is highest for COVID-19 (MODERATE). Wastewater viral activity for COVID-19 in the United States is MODERATE and about the same as last week (770 reporting sites). Wastewater viral activity for influenza A in the United States is LOW and rising compared with last week (736 reporting sites). Wastewater viral activity for RSV in the United States is VERY LOW and about the same as last week (695 reporting sites). New hospital admissions with COVID-19 nationally are VERY LOW (1.49 per 100,000 people in the week ending Nov 14, 2026, similar to the week before). New hospital admissions with influenza A nationally are LOW (3.49 per 100,000 people in the week ending Nov 14, 2026, higher than the week before). New hospital admissions with RSV nationally are VERY LOW (0.48 per 100,000 people in the week ending Nov 14, 2026, similar to the week before). CDC's everyday steps lower the spread of respiratory viruses: stay up to date with recommended vaccines, test if you have symptoms, stay home when you are sick, wash your hands and bring in fresh air. Community-level public-health information from CDC open data, not medical advice.",
+    "ai": null
+  }
+}

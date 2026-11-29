@@ -1,0 +1,932 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-28T23:23:34.623Z",
+  "weekEnd": "2026-11-14",
+  "cdcUpdated": "2026-11-20",
+  "states": {
+    "AL": {
+      "flu": {
+        "value": 3.81,
+        "level": "low",
+        "sites": 18,
+        "trend": "down"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 18,
+        "trend": "down"
+      },
+      "covid": {
+        "value": 6.86,
+        "level": "moderate",
+        "sites": 18,
+        "trend": "steady"
+      }
+    },
+    "AK": {
+      "flu": {
+        "value": 7.82,
+        "level": "moderate",
+        "sites": 4,
+        "trend": "up"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 4,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 11.29,
+        "level": "high",
+        "sites": 4,
+        "trend": "up"
+      }
+    },
+    "AZ": {
+      "flu": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 2,
+        "trend": "steady"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 2,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 3.74,
+        "level": "low",
+        "sites": 2,
+        "trend": "steady"
+      }
+    },
+    "AR": {
+      "flu": {
+        "value": 3.88,
+        "level": "low",
+        "sites": 3,
+        "trend": "down"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 4,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 10.61,
+        "level": "high",
+        "sites": 4,
+        "trend": "steady"
+      }
+    },
+    "CA": {
+      "flu": {
+        "value": 7.73,
+        "level": "moderate",
+        "sites": 70,
+        "trend": "steady"
+      },
+      "rsv": {
+        "value": 1.64,
+        "level": "very-low",
+        "sites": 70,
+        "trend": "up"
+      },
+      "covid": {
+        "value": 8.12,
+        "level": "high",
+        "sites": 70,
+        "trend": "steady"
+      }
+    },
+    "CO": {
+      "flu": {
+        "value": 3.49,
+        "level": "low",
+        "sites": 2,
+        "trend": "up"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 3,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 8.77,
+        "level": "high",
+        "sites": 3,
+        "trend": "up"
+      }
+    },
+    "CT": {
+      "flu": {
+        "value": 5.09,
+        "level": "low",
+        "sites": 9,
+        "trend": "up"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 9,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 11.99,
+        "level": "very-high",
+        "sites": 9,
+        "trend": "steady"
+      }
+    },
+    "DE": {
+      "flu": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 9,
+        "trend": "steady"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 9,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 4.67,
+        "level": "low",
+        "sites": 9,
+        "trend": "down"
+      }
+    },
+    "DC": {
+      "flu": {
+        "value": 3.12,
+        "level": "low",
+        "sites": 1,
+        "trend": "up"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 1,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 10.58,
+        "level": "high",
+        "sites": 1,
+        "trend": "down"
+      }
+    },
+    "FL": {
+      "flu": {
+        "value": 7.46,
+        "level": "moderate",
+        "sites": 11,
+        "trend": "steady"
+      },
+      "rsv": {
+        "value": 5.7,
+        "level": "high",
+        "sites": 11,
+        "trend": "up"
+      },
+      "covid": {
+        "value": 11.76,
+        "level": "very-high",
+        "sites": 11,
+        "trend": "steady"
+      }
+    },
+    "GA": {
+      "flu": {
+        "value": 3.53,
+        "level": "low",
+        "sites": 17,
+        "trend": "up"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 17,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 6.81,
+        "level": "moderate",
+        "sites": 17,
+        "trend": "steady"
+      }
+    },
+    "HI": {
+      "flu": {
+        "value": 14.56,
+        "level": "high",
+        "sites": 3,
+        "trend": "down"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 3,
+        "trend": "down"
+      },
+      "covid": {
+        "value": 7.59,
+        "level": "moderate",
+        "sites": 3,
+        "trend": "up"
+      }
+    },
+    "ID": {
+      "flu": {
+        "value": 6.16,
+        "level": "moderate",
+        "sites": 5,
+        "trend": "steady"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 5,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 8.49,
+        "level": "high",
+        "sites": 5,
+        "trend": "up"
+      }
+    },
+    "IL": {
+      "flu": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 65,
+        "trend": "steady"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 65,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 4.57,
+        "level": "low",
+        "sites": 65,
+        "trend": "up"
+      }
+    },
+    "IN": {
+      "flu": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 25,
+        "trend": "steady"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 24,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 4.64,
+        "level": "low",
+        "sites": 25,
+        "trend": "steady"
+      }
+    },
+    "IA": {
+      "flu": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 12,
+        "trend": "steady"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 12,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 2.79,
+        "level": "low",
+        "sites": 12,
+        "trend": "up"
+      }
+    },
+    "KS": {
+      "flu": {
+        "value": 2.57,
+        "level": "low",
+        "sites": 14,
+        "trend": "up"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 14,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 4.98,
+        "level": "moderate",
+        "sites": 14,
+        "trend": "up"
+      }
+    },
+    "KY": {
+      "flu": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 17,
+        "trend": "down"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 11,
+        "trend": "down"
+      },
+      "covid": {
+        "value": 5.91,
+        "level": "moderate",
+        "sites": 17,
+        "trend": "down"
+      }
+    },
+    "LA": {
+      "flu": {
+        "value": 8.51,
+        "level": "moderate",
+        "sites": 2,
+        "trend": "steady"
+      },
+      "rsv": {
+        "value": 3.51,
+        "level": "moderate",
+        "sites": 2,
+        "trend": "up"
+      },
+      "covid": {
+        "value": 3,
+        "level": "low",
+        "sites": 2,
+        "trend": "down"
+      }
+    },
+    "ME": {
+      "flu": {
+        "value": 3.95,
+        "level": "low",
+        "sites": 13,
+        "trend": "up"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 9,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 5.04,
+        "level": "moderate",
+        "sites": 13,
+        "trend": "steady"
+      }
+    },
+    "MD": {
+      "flu": {
+        "value": 2.79,
+        "level": "low",
+        "sites": 8,
+        "trend": "steady"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 8,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 7.75,
+        "level": "moderate",
+        "sites": 8,
+        "trend": "up"
+      }
+    },
+    "MA": {
+      "flu": {
+        "value": 13.19,
+        "level": "high",
+        "sites": 6,
+        "trend": "up"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 6,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 9.82,
+        "level": "high",
+        "sites": 6,
+        "trend": "down"
+      }
+    },
+    "MI": {
+      "flu": {
+        "value": 2.61,
+        "level": "low",
+        "sites": 20,
+        "trend": "up"
+      },
+      "rsv": {
+        "value": 2.66,
+        "level": "low",
+        "sites": 20,
+        "trend": "up"
+      },
+      "covid": {
+        "value": 3.78,
+        "level": "low",
+        "sites": 20,
+        "trend": "up"
+      }
+    },
+    "MN": {
+      "flu": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 24,
+        "trend": "steady"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 22,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 26,
+        "trend": "steady"
+      }
+    },
+    "MS": {
+      "flu": {
+        "value": 3.73,
+        "level": "low",
+        "sites": 2,
+        "trend": "steady"
+      },
+      "rsv": {
+        "value": 2.46,
+        "level": "low",
+        "sites": 2,
+        "trend": "up"
+      },
+      "covid": {
+        "value": 8.84,
+        "level": "high",
+        "sites": 2,
+        "trend": "up"
+      }
+    },
+    "MT": {
+      "covid": {
+        "value": 10.83,
+        "level": "high",
+        "sites": 2,
+        "trend": "down"
+      }
+    },
+    "NE": {
+      "flu": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 13,
+        "trend": "steady"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 13,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 3.94,
+        "level": "low",
+        "sites": 13,
+        "trend": "steady"
+      }
+    },
+    "NV": {
+      "flu": {
+        "value": 7.51,
+        "level": "moderate",
+        "sites": 7,
+        "trend": "up"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 7,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 13.72,
+        "level": "very-high",
+        "sites": 7,
+        "trend": "up"
+      }
+    },
+    "NH": {
+      "flu": {
+        "value": 3.73,
+        "level": "low",
+        "sites": 17,
+        "trend": "steady"
+      },
+      "rsv": {
+        "value": 1.82,
+        "level": "low",
+        "sites": 17,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 4.39,
+        "level": "low",
+        "sites": 17,
+        "trend": "steady"
+      }
+    },
+    "NJ": {
+      "flu": {
+        "value": 5.26,
+        "level": "low",
+        "sites": 24,
+        "trend": "steady"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 24,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 7.63,
+        "level": "moderate",
+        "sites": 24,
+        "trend": "down"
+      }
+    },
+    "NM": {
+      "covid": {
+        "value": 5.86,
+        "level": "moderate",
+        "sites": 4,
+        "trend": "steady"
+      }
+    },
+    "NY": {
+      "flu": {
+        "value": 3.7,
+        "level": "low",
+        "sites": 2,
+        "trend": "up"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 2,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 9.15,
+        "level": "high",
+        "sites": 2,
+        "trend": "up"
+      }
+    },
+    "NC": {
+      "flu": {
+        "value": 1.49,
+        "level": "very-low",
+        "sites": 22,
+        "trend": "down"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 22,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 7.94,
+        "level": "high",
+        "sites": 22,
+        "trend": "steady"
+      }
+    },
+    "OH": {
+      "flu": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 55,
+        "trend": "steady"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 53,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 2.27,
+        "level": "very-low",
+        "sites": 55,
+        "trend": "steady"
+      }
+    },
+    "OK": {
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 1,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 5,
+        "trend": "steady"
+      }
+    },
+    "OR": {
+      "flu": {
+        "value": 6.49,
+        "level": "moderate",
+        "sites": 17,
+        "trend": "up"
+      },
+      "covid": {
+        "value": 8.65,
+        "level": "high",
+        "sites": 17,
+        "trend": "steady"
+      }
+    },
+    "PA": {
+      "flu": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 31,
+        "trend": "steady"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 25,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 4.37,
+        "level": "low",
+        "sites": 31,
+        "trend": "steady"
+      }
+    },
+    "SC": {
+      "flu": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 22,
+        "trend": "steady"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 22,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 9.89,
+        "level": "high",
+        "sites": 22,
+        "trend": "steady"
+      }
+    },
+    "SD": {
+      "flu": {
+        "value": 1.72,
+        "level": "very-low",
+        "sites": 5,
+        "trend": "down"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 5,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 8.06,
+        "level": "high",
+        "sites": 5,
+        "trend": "up"
+      }
+    },
+    "TN": {
+      "flu": {
+        "value": 5.58,
+        "level": "moderate",
+        "sites": 2,
+        "trend": "up"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 2,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 15.53,
+        "level": "very-high",
+        "sites": 2,
+        "trend": "up"
+      }
+    },
+    "TX": {
+      "flu": {
+        "value": 7.21,
+        "level": "moderate",
+        "sites": 43,
+        "trend": "steady"
+      },
+      "rsv": {
+        "value": 4.3,
+        "level": "moderate",
+        "sites": 43,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 5.92,
+        "level": "moderate",
+        "sites": 43,
+        "trend": "steady"
+      }
+    },
+    "UT": {
+      "flu": {
+        "value": 3.66,
+        "level": "low",
+        "sites": 31,
+        "trend": "up"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 31,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 12,
+        "level": "very-high",
+        "sites": 31,
+        "trend": "up"
+      }
+    },
+    "VT": {
+      "flu": {
+        "value": 5.31,
+        "level": "low",
+        "sites": 3,
+        "trend": "up"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 3,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 4.06,
+        "level": "low",
+        "sites": 3,
+        "trend": "down"
+      }
+    },
+    "VA": {
+      "flu": {
+        "value": 2.88,
+        "level": "low",
+        "sites": 12,
+        "trend": "up"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 12,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 7.11,
+        "level": "moderate",
+        "sites": 30,
+        "trend": "down"
+      }
+    },
+    "WA": {
+      "flu": {
+        "value": 5.83,
+        "level": "moderate",
+        "sites": 21,
+        "trend": "up"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 19,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 10.52,
+        "level": "high",
+        "sites": 21,
+        "trend": "steady"
+      }
+    },
+    "WV": {
+      "flu": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 1,
+        "trend": "steady"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 1,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 8.32,
+        "level": "high",
+        "sites": 1,
+        "trend": "steady"
+      }
+    },
+    "WI": {
+      "flu": {
+        "value": 1.3,
+        "level": "very-low",
+        "sites": 40,
+        "trend": "steady"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 40,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 9.36,
+        "level": "high",
+        "sites": 40,
+        "trend": "up"
+      }
+    },
+    "WY": {
+      "flu": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 5,
+        "trend": "steady"
+      },
+      "covid": {
+        "value": 9.73,
+        "level": "high",
+        "sites": 6,
+        "trend": "up"
+      },
+      "rsv": {
+        "value": 1,
+        "level": "very-low",
+        "sites": 1,
+        "trend": "unknown"
+      }
+    }
+  }
+}

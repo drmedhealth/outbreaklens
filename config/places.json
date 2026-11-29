@@ -1,0 +1,4 @@
+{
+  "$comment": "Places pre-generated every week by .github/workflows/weekly-summaries.yml. Ids are \"US\", a state code (\"CA\") or \"STATE:County\" exactly as CDC spells the county (\"CA:Los Angeles\"). Keep this list short: each place is one CDC query set and, with an AI key, one model call.",
+  "places": ["US", "CA", "CA:Los Angeles"]
+}

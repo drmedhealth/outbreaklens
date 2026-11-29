@@ -1,0 +1,11 @@
+.next
+out
+node_modules
+coverage
+playwright-report
+test-results
+package-lock.json
+public/embed
+public/data
+src/data/us-states.ts
+e2e/fixtures
